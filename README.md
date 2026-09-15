@@ -631,7 +631,7 @@ Shows confidence score → Auditor sees recommendations → Makes final decision
 
 # 👨‍💻 Author
 
-**Daivik S M**
+**Darshith C**
 Full Stack Developer | Computer Science Engineer
 
 ---
